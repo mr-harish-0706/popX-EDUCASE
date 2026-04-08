@@ -1,0 +1,37 @@
+.account-page {
+  background: var(--color-bg-card);
+}
+
+.account-page__topbar {
+  padding: 20px 24px 16px;
+}
+
+.account-page__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.account-page__divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 0;
+}
+
+.account-page__divider--dashed {
+  border: none;
+  height: 0;
+  border-top: 1.5px dashed var(--color-border);
+  background: transparent;
+  margin: 0;
+}
+
+.account-page__body {
+  padding: 20px 24px;
+}
+
+.account-page__desc {
+  font-size: 13.5px;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}

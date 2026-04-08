@@ -1,0 +1,41 @@
+.btn {
+  height: 50px;
+  border: none;
+  border-radius: var(--radius-button);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease, background 0.15s ease;
+  font-family: var(--font-main);
+  letter-spacing: 0.01em;
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.btn--primary {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn--primary:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.btn--secondary {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.btn--secondary:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.btn--disabled,
+.btn:disabled {
+  background: var(--color-primary-disabled);
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 1;
+}
